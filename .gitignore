@@ -1,0 +1,8 @@
+bin/
+obj/
+out/
+*.bin
+*.log
+proxy-headers.txt
+.vs/
+.idea/
