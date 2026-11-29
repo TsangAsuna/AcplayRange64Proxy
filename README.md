@@ -30,11 +30,13 @@ offsets (2.3 GB, 2^31 boundary, and file tail).
 
 ## Usage
 
-Self-contained single-file builds are produced by GitHub Actions
-(`AcplayRange64Proxy-win-x64.exe`, `AcplayRange64Proxy-linux-x64`).
+Self-contained single-file builds are produced by GitHub Actions:
+
+- artifact `AcplayRange64Proxy-win-x64` → `AcplayRange64Proxy.exe`
+- artifact `AcplayRange64Proxy-linux-x64` → `AcplayRange64Proxy`
 
 ```text
-AcplayRange64Proxy-win-x64.exe --listen http://0.0.0.0:30001 --upstream http://192.168.3.39:30000
+AcplayRange64Proxy.exe --listen http://0.0.0.0:30001 --upstream http://192.168.3.39:30000
 ```
 
 - `--upstream` — base URL of the Acplay/dandanplay host (default `http://127.0.0.1:30000`).

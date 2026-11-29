@@ -6,6 +6,8 @@
     <AssemblyName>AcplayRange64Proxy</AssemblyName>
     <RootNamespace>AcplayRange64Proxy</RootNamespace>
     <InvariantGlobalization>true</InvariantGlobalization>
+    <StaticWebAssetsEnabled>false</StaticWebAssetsEnabled>
+    <PublishIisAssets>false</PublishIisAssets>
     <PublishSingleFile Condition="'$(RuntimeIdentifier)' != ''">true</PublishSingleFile>
     <SelfContained Condition="'$(RuntimeIdentifier)' != ''">true</SelfContained>
     <RuntimeIdentifiers>win-x64;linux-x64</RuntimeIdentifiers>
